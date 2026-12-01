@@ -12,7 +12,7 @@
 
 I utilize my knowledge of human systems and experience with people to create well thought out applications of user-friendly design to the websites I have and will design.
 
-:mailbox:How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-Eduardo-Tan-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-tan-404066196/)
+:mailbox:How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-Eduardo-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-tan-404066196/)
 
 📈My Stats:
 [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=eduardo-m-tan&theme=dracula&date_format=M%20j%5B%2C%20Y%5D&mode=weekly)](https://git.io/streak-stats)
