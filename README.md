@@ -12,7 +12,9 @@
 
 I utilize my knowledge of human systems and experience with people to create well thought out applications of user-friendly design to the websites I have and will design.
 
-:mailbox:How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-Eduardo-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-tan-404066196/)
+💻[![CodePen](https://img.shields.io/badge/-CodePen-white?style=flat&logoColor=black)](https://codepen.io/eduardo-m-tan)
+
+:mailbox:How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-Linkedin-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-tan-404066196/)
 
 📈My Stats:
 
