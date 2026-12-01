@@ -7,6 +7,14 @@
 - My portfolio is continuously growing and my studies on human systems engineering allows me to keep learning how to improve each site and iteration.
 
 ⚡As far as other hobbies and experience, I am a shift supervisor at Starbucks and have been working there for over 8 years, I am a figure skater, I enjoy kickboxing, and I also enjoy general fitness. 
+
+▶️Within the future, I plan to continue learning about human systems engineering and UI/UX while searching for internships or jobs in the field of User Interface and User Experience.
+
+I utilize my knowledge of human systems and experience with people to create well thought out applications of user-friendly design to the websites I have and will design.
+
+![GitHub Stats](https://vercel.app)
+
+![GitHub Streak](https://demolab.com)
 <!--
 **eduardo-m-tan/eduardo-m-tan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
