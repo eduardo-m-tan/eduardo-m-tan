@@ -1,5 +1,12 @@
-## Hi there 👋
+# Hi there, my name is Eduardo Tan 👋
 
+🌱 I am a Human Systems Engineering student at Arizona State University focusing on User Interface and User Experience.
+
+🖋️ My passion lies within optimizing technology to work with the natural flow of the human brain and its way of thinking, good system design goes unnoticed but bad design is extra noticeable! The correct tools also help us go further. Currently, my interests lie in learning how to program Point of Sales systems that are used within food service environments, as well as creating fitness applications for working adults. 
+- I am currently learning advanced interaction scripting in JavaScript and seeking to learn further.
+- My portfolio is continuously growing and my studies on human systems engineering allows me to keep learning how to improve each site and iteration.
+
+⚡As far as other hobbies and experience, I am a shift supervisor at Starbucks and have been working there for over 8 years, I am a figure skater, I enjoy kickboxing, and I also enjoy general fitness. 
 <!--
 **eduardo-m-tan/eduardo-m-tan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
