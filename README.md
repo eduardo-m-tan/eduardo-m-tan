@@ -12,9 +12,11 @@
 
 I utilize my knowledge of human systems and experience with people to create well thought out applications of user-friendly design to the websites I have and will design.
 
-![GitHub Stats](https://vercel.app)
+:mailbox:How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-Dominik-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-tan-404066196/)
 
-![GitHub Streak](https://demolab.com)
+📈My Stats:
+[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=eduardo-m-tan&theme=dracula&date_format=M%20j%5B%2C%20Y%5D&mode=weekly)](https://git.io/streak-stats)
+
 <!--
 **eduardo-m-tan/eduardo-m-tan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
